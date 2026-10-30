@@ -597,4 +597,23 @@ class SupabaseService {
     }
   }
   void addOnlineExam(OnlineExamModel exam) => _onlineExams.insert(0, exam);
+
+  Future<void> saveFcmToken(String token) async {
+    try {
+      debugPrint('Saving device FCM Token to Supabase backend: $token');
+      final supabaseClient = client;
+      if (supabaseClient != null && supabaseClient.auth.currentSession != null) {
+        final userId = supabaseClient.auth.currentUser?.id;
+        if (userId != null) {
+          await supabaseClient.from('user_device_tokens').upsert({
+            'user_id': userId,
+            'fcm_token': token,
+            'updated_at': DateTime.now().toIso8601String(),
+          });
+        }
+      }
+    } catch (e) {
+      debugPrint('FCM Token backend store notice: $e');
+    }
+  }
 }

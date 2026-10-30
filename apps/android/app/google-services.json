@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "382919663258",
+    "project_id": "jmox-v1",
+    "storage_bucket": "jmox-v1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:382919663258:android:a5fcfa05cd5a89ce89c923",
+        "android_client_info": {
+          "package_name": "com.example.jmox_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkRrp2DBurueszL2PDuZAObo4StXM0N8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
