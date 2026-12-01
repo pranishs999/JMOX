@@ -1,109 +1,108 @@
-# .gitignore for JMOX project
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-# C extensions
-*.so
-# Distribution / packaging
-*.egg
-*.egg-info/
-.dist-info/
-build/
-develop-eggs/
-parts/
-sdist/
-var/
-*.log
-# Installer logs
-pip-log.txt
-pip-delete-this-directory.txt
-# Unit test / coverage reports
-htmlcov/
-.tox/
-.nox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.py,cover
-.hypothesis/
-.pytest_cache/
-# Jupyter Notebook
-.ipynb_checkpoints
-# Environments
-.env
-.venv/
-env/
-venv/
-ENV/
-env.bak/
-# PyInstaller
-*.manifest
-*.spec
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-# Pyre type checker
-.pyre/
-# VS Code
-.vscode/
-# macOS
-.DS_Store
-# Node / frontend
-node_modules/
-# Vite and build output
-dist/
-# React
-build/
-# Environment files
-.env*
-# Local config
-.idea/
-# Logs
-*.log
-# Database migrations (if generated files should be tracked, but we keep alembic versions)
-server/app/db/migrations/versions/*.pyc
-# Temporary files
-*.tmp
-*.swp
-# Flutter & Dart
+
+# ==========================================
+# JMOX - Flutter Project Git Ignore
+# ==========================================
+
+# Flutter / Dart
 .dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
 .packages
 .pub-cache/
 .pub/
 build/
-flutter_*.png
-*.iml
-.flutter-plugins
-.flutter-plugins-dependencies
+coverage/
+.flutter-versions
+
+# Keep dependency lockfile for applications
+!pubspec.lock
+
+# Generated files
+*.freezed.dart
+*.g.dart
+*.mocks.dart
 
 # Android
-apps/android/.gradle/
-apps/android/local.properties
-apps/android/app/build/
+android/.gradle/
+android/local.properties
+android/key.properties
+android/captures/
+android/app/debug/
+android/app/profile/
+android/app/release/
 
-# iOS / macOS
-apps/ios/Pods/
-apps/ios/.symlinks/
-apps/ios/Flutter/Flutter.framework
-apps/ios/Flutter/Flutter.podspec
-apps/macos/Pods/
-apps/macos/.symlinks/
-apps/macos/Flutter/ephemeral/
+# Signing credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
 
-# Secrets
-*.pem
-*.key
-.env
-.env*.local
-!.env.example
+# iOS
+ios/Flutter/.last_build_id
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/Runner.xcworkspace/
+ios/Runner/GeneratedPluginRegistrant.*
 
-# Misc
-*.tmp
-*.swp
+# macOS
+macos/Pods/
+macos/Flutter/ephemeral/
+
+# Windows
+windows/flutter/ephemeral/
+windows/flutter/generated_plugin_registrant.cc
+windows/flutter/generated_plugin_registrant.h
+windows/flutter/generated_plugins.cmake
+windows/CMakeFiles/
+windows/CMakeCache.txt
+
+# Linux
+linux/flutter/ephemeral/
+linux/flutter/generated_plugin_registrant.cc
+linux/flutter/generated_plugin_registrant.h
+linux/flutter/generated_plugins.cmake
+
+# Web
+web/.dart_tool/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
 *.sublime-workspace
 *.sublime-project
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Private credentials
+secrets/
+credentials/
+service-account*.json
+*service-account*.json
+firebase-adminsdk*.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.bak
+*.old
+.DS_Store
+Thumbs.db
+
+# Local databases and backups
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.backup
+*.dump
+
+# Test artifacts
+test-results/
+integration_test_results/
